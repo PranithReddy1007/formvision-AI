@@ -2,7 +2,7 @@
 
 AI-powered personalised fitness trainer with form correction and motion analysis.
 Societal Based Mini Project (24CSE57), Semester V, New Horizon College of Engineering.
-Sole developer: Bhuvan Tej. Guide: Dr Srividya G. **Hard deadline: 25 Nov 2026.**
+Sole developer: Pranith Reddy
 
 ## Current status
 
